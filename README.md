@@ -1,5 +1,11 @@
 # Whisk & Wonder – Bakery Website Project
 
+
+ **Live Website:**  
+https://uswa-nawaz.github.io/Bakery-Website-1st-Sem/
+
+---
+
 ## 📌 About This Project
 The project is a simple bakery website named **“Whisk & Wonder”**.  
 It was created as a beginner-level academic project in 1st semester.
